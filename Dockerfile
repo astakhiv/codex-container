@@ -1,6 +1,6 @@
 FROM debian:bookworm-slim
 
-RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl git ripgrep && \
+RUN apt-get update && apt-get install -y --no-install-recommends bubblewrap ca-certificates curl git ripgrep && \
     rm -rf /var/lib/apt/lists/*
 
 # Homebrew's arm64_linux digest for the OpenAI codex-package archive.
