@@ -5,6 +5,7 @@ agent() {
         return 1
     fi
     container run --rm -it \
+        --memory 6G \
         -v "$project:/workspace" \
         -w /workspace \
         codex-agent
